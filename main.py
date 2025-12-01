@@ -115,3 +115,4 @@ if __name__ == "__main__":
     print("Приклад k-way merge:")
     print("Вхід:", lists)
     print("Результат:", merge_k_lists(lists))
+
